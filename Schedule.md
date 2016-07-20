@@ -33,11 +33,9 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 9:00-10:30 am (Session 1) | open datasets in geosciences | DSS Meeting Room |
 | 9:00-10:30 am (Session 2) | remote sensing image analysis | DSS Seminar Room |
 | | | |
-| | | |
-| 10:30 - 11:00 am | coffee ||
+| 10:30 - 11:00 am | coffee | |
 | 10:30 am - 12:00 am (Session 1) | databases and vector data | DSS Meeting Room |
 | 10:30 am - 12:00 am (Session 2) | mapping and visualization | DSS Seminar Room |
-
 | 12:30 - 1:30 pm | Lunch break | |
 | 1:30 - 5:00 pm | open session |  |
 
