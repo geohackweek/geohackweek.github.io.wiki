@@ -2,13 +2,19 @@ Our mission is to create a forum for collective innovation in developing softwar
 
 ### Training and Education
 
-We will share knowledge in modern software tools aimed at handling increasingly large and complex earth science datasets. Our approach will be to develop templates for best practices in solving common geospatial data science challenges, built off a set of sample datasets provided during the hackathon. We will learn from leading experts in various fields and also contribute as a community to the development of educational content that can be shared across disciplines. 
+We will share knowledge in modern software tools aimed at handling increasingly large and complex earth science datasets. Our approach will be to develop templates for best practices in solving common geospatial data science challenges, built off a set of sample datasets provided during the hackathon. We will learn from leading experts in various fields, and use this to develop educational content that can be shared across disciplines long after the event. 
+
+Our training will focus on software tools, but we will also explore challenges in successfully navigating complexity in project management and design. 
 
 ### Software Development
 
-We will harness our collective talent assembled during the event to rapidly advance the development of a small number of existing software tools. 
+We will harness our collective talent assembled during the event to rapidly advance the development of a small number of existing software tools. This year our goal is to assist Google Earth Engine in improving their Python API.
 
-### Community Building
+### Networking and Community Building
 
+We will connect students, faculty, software developers and others across industry, government and academic settings. 
+The connections we make during the hackathon will be maintained through an online user community. We hope our activities can foster the growth of an interdisciplinary network for solving Earth science challenges.
 
-### Data Accessibility  
+### Data Accessibility
+
+A challenge of many Earth science investigations is accessing increasingly large datasets, such as high resolution remote sensing imagery. We will explore various solutions, including the co-location of datasets with software tools using commercial cloud products.    
