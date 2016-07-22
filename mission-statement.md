@@ -2,9 +2,7 @@ Our mission is to create a forum for collective innovation in developing softwar
 
 ### Training and Education
 
-We will share knowledge in modern software tools aimed at handling increasingly large and complex earth science datasets. Our approach will be to develop templates for best practices in solving common geospatial data science challenges, built off a set of sample datasets provided during the hackathon. We will learn from leading experts in various fields, and use this to develop educational content that can be shared across disciplines long after the event. 
-
-Our training will focus on software tools, but we will also explore challenges in successfully navigating complexity in project management and design. 
+We will share knowledge in modern software tools aimed at handling increasingly large and complex earth science datasets. Our approach will be to develop templates for best practices in solving common geospatial data science challenges, built off a set of sample datasets provided during the hackathon. We will learn from leading experts in various fields, and use this knowledge to develop educational content that can be shared across disciplines long after the event. Our training will focus on software tools, but we will also explore challenges in successfully navigating complexity in project management and design. 
 
 ### Software Development
 
@@ -17,4 +15,4 @@ The connections we make during the hackathon will be maintained through an onlin
 
 ### Data Accessibility
 
-A challenge of many Earth science investigations is accessing increasingly large datasets, such as high resolution remote sensing imagery. We will explore various solutions, including the co-location of datasets with software tools using commercial cloud products.    
+We recognize the challenge of many Earth science investigations in accessing increasingly large datasets, such as high resolution remote sensing imagery. We will explore various solutions, including the co-location of datasets with software tools using services provided by commercial cloud vendors.    
