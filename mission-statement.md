@@ -6,7 +6,7 @@ We will share knowledge in modern software tools aimed at handling increasingly 
 
 ### Software Development
 
-We will harness our collective talent assembled during the event to rapidly advance the development of a small number of existing software tools. This year our goal is to assist Google Earth Engine in improving their Python API.
+We will harness our collective talent assembled during the event to rapidly advance the development of software tools. This year our goal is to assist Google Earth Engine in expanding the capabilities of their Python API.
 
 ### Networking and Community Building
 
