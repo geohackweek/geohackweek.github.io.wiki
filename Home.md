@@ -14,4 +14,4 @@ Geohackweek will include support* for geospatial tools, technologies, resources 
 * [[DEM resources]] from ETOPO to LIDAR and beyond
 * [[Ocean circulation resources]] from ECCO to ARGO and beyond
 
-Support: Defined here as ranging from description and advocacy up to and including expert tutorials (group or 1-on-1) and demonstrations. The intent is for Geohackweek participants to discover and develop cursory understanding of new resources; and for new, good stuff: Come away with an understanding of the adoption path. 
+*support: Defined here as ranging from description and advocacy up to and including expert tutorials (group or 1-on-1) with demonstrations. The intent is for Geohackweek participants to discover and develop cursory understanding of new resources. Supposing you find something you'd like to explore further you should come away with an understanding of the adoption path. 
