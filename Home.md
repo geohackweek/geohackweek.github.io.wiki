@@ -8,7 +8,7 @@ Geohackweek will include support* for geospatial tools, technologies, resources 
 * [[ArcGIS]]
 * [[Google Earth]]
 * [[Public cloud platforms]] such as Google Cloud, Amazon Web Services and Microsoft Azure
-* [[Cobalt]] Html5-based data visualization
+* [[Cesium]] Html5-based data visualization
 * [[Worldwide Telescope]] GPU-based (PC-only) 5D geospatial vis engine
 * [[GeoMapApp]] available through Lamont-Doherty
 * [[DEM resources]] from ETOPO to LIDAR and beyond
