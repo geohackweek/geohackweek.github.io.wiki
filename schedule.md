@@ -10,7 +10,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 10:30 - 11:00 am | coffee | |
 | 11:00 am - 12:30 pm | datasets for exploration during the week | conference room |
 | 12:30 - 2:00 pm | Lunch break | |
-| 2:00 - 4:30 pm | Google Earth Engine (GEE) tutorial | conference room |
+| 2:00 - 4:30 pm | Google Earth Engine (GEE) introductory lecture | conference room |
 | 4:30 - 4:45 pm | Break | |
 | 4:45 pm - 5:30 pm | set up for Tuesday GEE session | conference room |
 | evening | Welcome reception | Data Science Studio |
@@ -37,7 +37,9 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 10:30 am - 12:00 am (Session 1) | databases and vector data | DSS Meeting Room |
 | 10:30 am - 12:00 am (Session 2) | mapping and visualization | DSS Seminar Room |
 | 12:30 - 1:30 pm | Lunch break | |
-| 1:30 - 5:00 pm | open session |  |
+| 1:30 - 4:00 pm | open session |  |
+| 4:30 - 5:30 pm | SEFS Seminar | forestry building  |
+| 5:30 - 7 pm | SEFS reception | forestry building |
 
 # Thursday November 16 
 
