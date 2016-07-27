@@ -16,10 +16,7 @@ This wiki is set up for all participants to use, read and edit. All you need is 
 If you are registered for the hack week, please take a minute to do the following:
 
 - Add your name to the [Participants List](Participants) page
-- Have an idea for a project to collaborate on? Add it to the [Hackpad](https://hackpad.com/Astro-Hack-Week-2015-Hack-Index-RLfELNMgCSC)
+- Have an idea for a project to collaborate on? We're building a [hackpad](https://hackpad.com/) page soon!
 - New to hacking? There's some guidance [here](HackingCentral)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](Breakouts) page
-- Follow some of the participants on twitter at [#AstroHackWeek](https://twitter.com/hashtag/astrohackweek?f=realtime&src=hash)
-
-The success of this hack week is up to you: come prepared to collaborate on some awesome new topics!
-
+- Follow some of the participants on twitter (TBA soon)
