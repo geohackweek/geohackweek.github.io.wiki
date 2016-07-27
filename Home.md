@@ -17,6 +17,6 @@ If you are registered for the hack week, please take a minute to do the followin
 
 - Add your name to the [Participants List](Participants) page
 - Have an idea for a project to collaborate on? We're building a [hackpad](https://hackpad.com/) page soon!
-- New to hacking? There's some guidance [here](HackingCentral)
+- New to hacking? There's some guidance [here](Hacking Central)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](Breakouts) page
 - Follow some of the participants on twitter (TBA soon)
