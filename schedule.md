@@ -1,3 +1,4 @@
+[[home]]
 Here is the draft schedule for geohackweek 2016. We are currently developing this and it is subject to change. 
 
 # Monday November 14 
@@ -26,7 +27,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 2:00 - 5:30 pm | Open session: GEE available for consultation | Active Learning Classroom |
 | evening | free |
 
-# Wednesday November 15
+# Wednesday November 16
 
 | Time          | Activity / Session  | Location |
 |:-------------:|:-------------:|:-------------:|
@@ -41,14 +42,14 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 4:30 - 5:30 pm | SEFS Seminar | forestry building  |
 | 5:30 - 7 pm | SEFS reception | forestry building |
 
-# Thursday November 16 
+# Thursday November 17
 
 | Time          | Activity / Session  | Location |
 |:-------------:|:-------------:|:-------------:|
 | 9:00-10:30 am (Session 1) | lightning talks | Conference room |
 
 
-# Friday November 17
+# Friday November 18
 
 | Time          | Activity / Session  | Location |
 |:-------------:|:-------------:|:-------------:|
