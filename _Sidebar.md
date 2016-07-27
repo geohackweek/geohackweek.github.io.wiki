@@ -1,5 +1,12 @@
 ## Geohackweek 2016 Topics
 
-- test 1
-- test 2 
-   - test 2.1
+* [[Google Earth Engine]]
+* [[ArcGIS]]
+* [[Google Earth]]
+* [[Public cloud platforms]] such as Google Cloud, Amazon Web Services and Microsoft Azure
+* [[Cesium]] Html5-based data visualization
+* [[Worldwide Telescope]] GPU-based (PC-only) 5D geospatial vis engine
+* [[GeoMapApp]] available through Lamont-Doherty
+* [[DEM resources]] from ETOPO to LIDAR and beyond
+* [[Ocean circulation resources]] from ECCO to ARGO and beyond
+
