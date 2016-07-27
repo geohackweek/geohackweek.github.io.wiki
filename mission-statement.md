@@ -1,3 +1,5 @@
+[[home]]
+
 Our mission is to create a forum for collective innovation in developing software to address Earth science challenges. We will draw from eScience Institute [working group methodologies](http://escience.washington.edu/working-groups/) to advance the following four goals:
 
 ### Training and Education
