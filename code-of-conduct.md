@@ -1,9 +1,6 @@
-### Geohackweek 2016 code of conduct
+[[home]]
 
-* No spittin'
-* No fightin'
-* No swearin'
-* You MAY NOT throw empty beer bottles at the band
+### Geohackweek 2016 code of conduct
 
 Geohackweek is dedicated to providing a harassment-free learning experience for everyone regardless of gender, gender identity and expression, sexual orientation, disability, physical appearance, body size, race, age or religion. We do not tolerate harassment of participants in any form. Sexual language and imagery is not appropriate for any conference venue, including talks. Conference participants violating these rules may be sanctioned or expelled from the conference without a refund at the discretion of the organizers. 
 
