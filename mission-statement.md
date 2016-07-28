@@ -15,7 +15,7 @@ We will harness our collective talent assembled during the event to rapidly adva
 We will connect students, faculty, software developers and others across industry, government and academic settings. 
 The connections we make during the hackathon will be maintained through an online user community. We hope our activities can foster the growth of an interdisciplinary network for solving Earth science challenges.
 
-### Data Accessibility
+### Data Accessibility / Sustaining an Open Source Community
 
 We recognize the challenge of many Earth science investigations in accessing increasingly large datasets, such as high resolution remote sensing imagery. We will explore various solutions, including the co-location of datasets with software tools using services provided by commercial cloud vendors.    
 
