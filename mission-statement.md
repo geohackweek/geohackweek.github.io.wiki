@@ -1,10 +1,10 @@
 [[home]]
 
-Our mission is to create a forum for collective innovation in developing software to address Earth science challenges. We will draw from eScience Institute [working group methodologies](http://escience.washington.edu/working-groups/) to advance the following four goals:
+Our mission is to create a forum for collective innovation in developing software to address geospatial science challenges. We will draw from eScience Institute [working group methodologies](http://escience.washington.edu/working-groups/) to advance the following four goals:
 
 ### Training and Education
 
-We will share knowledge in modern software tools aimed at handling increasingly large and complex earth science datasets. Our approach will be to develop templates for best practices in solving common geospatial data science challenges, built off a set of sample datasets provided during the hackathon. We will learn from leading experts in various fields, and use this knowledge to develop educational content that can be shared across disciplines long after the event. Our training will focus on software tools, but we will also explore challenges in successfully navigating complexity in project management and design. 
+We will share knowledge in modern software tools aimed at handling increasingly large and complex geospatial science datasets. Our approach will be to develop templates for best practices in solving common geospatial data science challenges, built off a set of sample datasets provided during the hackathon. We will learn from leading experts in various fields, and use this knowledge to develop educational content that can be shared across disciplines long after the event. Our training will focus on software tools, but we will also explore challenges in successfully navigating complexity in project management and design. 
 
 ### Software Development
 
