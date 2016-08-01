@@ -7,7 +7,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 | Time          | Activity / Session    | Location  | 
 |:-------------:|:-------------:|:-------------:|
-| 9:00 - 9:30 am | Welcome and team networking activities | conference room  | 
+| 9:00 - 9:30 am | Welcome and team networking activities | Data Science Studio | 
 | 9:30 - 10:30 am | Introduction to geospatial data science tools | conference room |
 | 10:30 - 11:00 am | coffee | |
 | 11:00 am - 12:30 pm | datasets for exploration during the week | conference room |
