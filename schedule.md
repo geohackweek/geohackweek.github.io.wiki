@@ -38,7 +38,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 10:30 - 10:45 am | coffee | |
 | 10:45 am - 12:00 pm | Python tools for geosciences: vector data | DSS Seminar Room |
 | 12:30 - 1:30 pm | Lunch break | |
-| 1:30 - 4:00 pm | open session and project work |  |
+| 1:30 - 4:00 pm | open session and project work | Data Science Studio |
 | 4:30 - 5:30 pm | SEFS Seminar | forestry building  |
 | 5:30 - 7 pm | SEFS reception | forestry building |
 
@@ -47,12 +47,12 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | Time          | Activity / Session  | Location |
 |:-------------:|:-------------:|:-------------:|
 | 9:00 am - 9:45 am | Python tools for geosciences: array datasets | DSS Seminar room |
-| 9:45 am - 10:30 am | Python tools for geosciences: remote sensing | DSS Seminar room |
+| 9:45 am - 10:30 am | Python tools for geosciences: remote sensing | DSS Meeting room |
 | 10:30 am - 10:45 am | coffee | |
 | 10:45 am - 12:00 pm | Interacting with remote data sources using Python  | |
 | 12:00 pm - 1:30 pm | Lunch break | |
-| 1:30 pm - 3:00 pm | Mapping and visualization | DSS Seminar Room| |
-| 3:00 pm - 6:00 pm | Open session and project work | Data Science Studio | |
+| 1:30 pm - 3:00 pm | Mapping and visualization | DSS Seminar Room| DSS Seminar room |
+| 3:00 pm - 6:00 pm | Open session and project work | Data Science Studio | Data Science Studio |
 
 # Friday November 18
 
@@ -60,8 +60,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 |:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | cloud computing and geospatial web services | DSS Seminar room |
 | 10:30 am - 10:45 am | coffee | |
-| 10:45 am - 12:00 pm | Interactive presentation of project work | |
+| 10:45 am - 12:00 pm | Interactive presentation of project work | DSS Meeting Room |
 | 12:00 pm - 1:30 pm | Lunch break | |
-| 1:30 pm - 4:00 pm | Unconference | | 
+| 1:30 pm - 4:00 pm | Unconference | DSS Seminar Room | 
   
   
