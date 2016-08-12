@@ -3,7 +3,6 @@
 Here is the draft schedule for geohackweek 2016. We are currently developing this and it is subject to change. 
 
 # DAY 1: Monday November 14 
-(note: conference room location TBD) 
 
 | Time          | Activity / Session    | Location  | 
 |:-------------:|:-------------:|:-------------:|
