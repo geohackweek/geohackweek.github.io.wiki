@@ -25,7 +25,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 11:00 am - 12:30 pm | GEE workshop (Python API)| DSS Meeting Room |
 | 11:00 am - 12:30 pm | GEE workshop (JavaScript API)| DSS Seminar Room |
 | 12:30 - 2:00 pm | Lunch break | |
-| 2:00 - 5:30 pm | Open session and GEE API hackathon | Active Learning Classroom |
+| 2:00 - 5:30 pm | Open session and GEE API hackathon | Data Science Studio |
 | evening | free |
 
 # DAY 3: Wednesday November 16
@@ -57,8 +57,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 9:00 am - 10:30 am | finalizing project work | DSS Seminar room |
 | 10:30 am - 11:00 am | coffee | |
 | 11:00 am - 11:30 am | reproducibility discussion | DSS Meeting Room |
-| 11:30 team breakout to discover future directions | DSS Meeting Room |
-| 12:00 pm - 1:30 pm | Lunch break | |
+| 11:30 am - 12:30 pm | team breakout to discover future directions | DSS Meeting Room |
+| 12:30 pm - 1:30 pm | Lunch break | |
 | 1:30 pm - 4:00 pm | Project presentations | DSS Seminar Room | 
   
   
