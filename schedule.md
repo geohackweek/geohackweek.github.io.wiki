@@ -47,7 +47,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 |:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Access to remote geospatial datasets using Python | DSS Seminar room |
 | 10:30 am - 11:00 am | coffee | |
-| 11:00 am - 12:30 pm | Deployment of cloud computing services  | |
+| 11:00 am - 12:30 pm | Deployment of cloud computing services  | DSS Seminar room |
 | 12:00 pm - 1:30 pm | Lunch break | |
 | 1:30 pm - 5:00 pm | Open session and project work | Data Science Studio |
 
@@ -60,6 +60,6 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 | 11:00 am - 11:30 am | reproducibility discussion | DSS Meeting Room |
 | 11:30 team breakout to discover future directions | DSS Meeting Room |
 | 12:00 pm - 1:30 pm | Lunch break | |
-| 1:30 pm - 4:00 pm | Unconference | DSS Seminar Room | 
+| 1:30 pm - 4:00 pm | Project presentations | DSS Seminar Room | 
   
   
