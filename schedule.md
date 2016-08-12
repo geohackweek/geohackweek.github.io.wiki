@@ -7,8 +7,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 | Time          | Activity / Session    | Location  | 
 |:-------------:|:-------------:|:-------------:|
-| 9:00 - 9:30 am | Welcome and team networking activities | Data Science Studio | 
-| 9:30 - 10:30 am | Introduction to geospatial data science tools | conference room |
+| 9:00 - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | 
+| 9:30 - 10:30 am | Introduction to data science tools and frameworks | conference room |
 | 10:30 - 11:00 am | coffee | |
 | 11:00 am - 12:30 pm | Python tools for geosciences: raster data | conference room |
 | 12:30 - 2:00 pm | Lunch break | |
@@ -21,8 +21,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 | Time          | Session / Activity | Location | 
 |:-------------:|:-------------:| :-------------:|
-| 9:00 - 10:30 am | GEE workshop (Python API) | DSS Meeting Room |
-| 9:00 - 10:30 am | GEE workshop (JavaScript API) | DSS Seminar Room |
+| 9:00 am - 10:30 am | Python tools for geosciences: vector data | DSS Meeting Room |
 | 10:30 - 11:00 am | coffee | |
 | 11:00 am - 12:30 pm | GEE workshop (Python API)| DSS Meeting Room |
 | 11:00 am - 12:30 pm | GEE workshop (JavaScript API)| DSS Seminar Room |
