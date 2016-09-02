@@ -21,8 +21,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 2: Tuesday November 15
 
-| Time          | Session / Activity | Location | 
-|:-------------:|:-------------:| :-------------:|
+| Time          | Session / Activity | Location | Instructor(s) | 
+|:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Python tools for geosciences: vector data | DSS Meeting Room | EM/AA |
 | 10:30 - 11:00 am | coffee | | |
 | 11:00 am - 12:30 pm | GEE workshop (Python API)| DSS Meeting Room | TE |
@@ -33,8 +33,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 3: Wednesday November 16
 
-| Time          | Activity / Session  | Location |
-|:-------------:|:-------------:|:-------------:|
+| Time          | Activity / Session  | Location | Instructor(s) | 
+|:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am -10:30 am | Multidimensional array analysis | DSS Meeting Room | JH/AA |
 | 10:30 - 11:00 am | coffee | | |
 | 11:00 am - 12:30 pm | Geoscience visualization tools | DSS Seminar Room | RL/BH/RF |
@@ -45,7 +45,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 4: Thursday November 17
 
-| Time          | Activity / Session  | Location |
+| Time          | Activity / Session  | Location | Instructor(s) | 
 |:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Access to remote geospatial datasets using Python | DSS Seminar room | EM/DS |
 | 10:30 am - 11:00 am | coffee | | | 
@@ -55,8 +55,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # Friday November 18
 
-| Time          | Activity / Session  | Location |
-|:-------------:|:-------------:|:-------------:|
+| Time          | Activity / Session  | Location | Instructor(s) | 
+|:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | finalizing project work | DSS Seminar room | all |
 | 10:30 am - 11:00 am | coffee | | |
 | 11:00 am - 11:30 am | reproducibility discussion | DSS Meeting Room | DB |
