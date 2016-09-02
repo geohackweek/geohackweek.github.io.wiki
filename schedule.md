@@ -3,7 +3,7 @@
 Here is the draft schedule for geohackweek 2016. We are currently developing this and it is subject to change. 
 
 ### Legend for Instructor names:
-* **AA**: Anthony Arendt; **DB**: David Beck; **JD**: James Douglass; **TE**: Tyler Erikson; **RF**: Rob Fatland; **JH** Joe Hamman; **BH**: Ben Hudson; **CK**: Catherine Kuhn; **RL**: Randy LeVeque; **EM**: Emilio Mayorga; **DS**: Landung "Don" Setiawan; **DS**: David Shean; **AS**: Allison Smith; **BW**: Ben Weinstein
+* **AA**: Anthony Arendt; **DB**: David Beck; **JD**: James Douglass; **TE**: Tyler Erikson; **RF**: Rob Fatland; **JH** Joe Hamman; **BH**: Ben Hudson; **CK**: Catherine Kuhn; **RL**: Randy LeVeque; **EM**: Emilio Mayorga; **DS**: Landung "Don" Setiawan; **DS**: David Shean; **AS**: Allison Smith; **AT**: Amanda Tan; **BW**: Ben Weinstein
 
 # DAY 1: Monday November 14 
 
@@ -49,7 +49,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Access to remote geospatial datasets using Python | DSS Seminar room | EM/DS |
 | 10:30 am - 11:00 am | coffee | | | 
-| 11:00 am - 12:30 pm | Deployment of cloud computing services  | DSS Seminar room | RF/AWS | 
+| 11:00 am - 12:30 pm | Deployment of cloud computing services  | DSS Seminar room | RF/AT | 
 | 12:00 pm - 1:30 pm | Lunch break | | |
 | 1:30 pm - 5:00 pm | Open session and project work | Data Science Studio | all |
 
