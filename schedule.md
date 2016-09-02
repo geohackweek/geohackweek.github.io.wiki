@@ -7,7 +7,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 1: Monday November 14 
 
-| Time          | Activity / Session    | Location  | Instructor(s) | 
+| Time          | Activity / Session    | Location  | Instructor | 
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | AA |
 | 9:30 - 10:30 am | Introduction to data science tools and frameworks | conference room | AA/DB/DS/BW/AS |
@@ -21,7 +21,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 2: Tuesday November 15
 
-| Time          | Session / Activity | Location | Instructor(s) | 
+| Time          | Session / Activity | Location | Instructor | 
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Python tools for geosciences: vector data | DSS Meeting Room | EM/AA |
 | 10:30 - 11:00 am | coffee | | |
@@ -33,7 +33,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 3: Wednesday November 16
 
-| Time          | Activity / Session  | Location | Instructor(s) | 
+| Time          | Activity / Session  | Location | Instructor | 
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am -10:30 am | Multidimensional array analysis | DSS Meeting Room | JH/AA |
 | 10:30 - 11:00 am | coffee | | |
@@ -45,8 +45,8 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # DAY 4: Thursday November 17
 
-| Time          | Activity / Session  | Location | Instructor(s) | 
-|:-------------:|:-------------:|:-------------:|
+| Time          | Activity / Session  | Location | Instructor | 
+|:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Access to remote geospatial datasets using Python | DSS Seminar room | EM/DS |
 | 10:30 am - 11:00 am | coffee | | | 
 | 11:00 am - 12:30 pm | Deployment of cloud computing services  | DSS Seminar room | RF/AWS | 
