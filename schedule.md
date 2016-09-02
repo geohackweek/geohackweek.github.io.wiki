@@ -35,7 +35,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 | Time          | Activity / Session  | Location | Instructor | 
 |:-------------:|:-------------:|:-------------:|:-------------:|
-| 9:00 am -10:30 am | Multidimensional array analysis | DSS Meeting Room | JH/AA |
+| 9:00 am -10:30 am | <img src="../../img/ndarray_icon.png" width = "70" align ="left"> Multidimensional array analysis | DSS Meeting Room | JH/AA |
 | 10:30 - 11:00 am | coffee | | |
 | 11:00 am - 12:30 pm | Geoscience visualization tools | DSS Seminar Room | RL/BH/RF |
 | 12:30 - 1:30 pm | Lunch break | | |
