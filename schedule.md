@@ -2,19 +2,22 @@
 
 Here is the draft schedule for geohackweek 2016. We are currently developing this and it is subject to change. 
 
+### Legend for Instructor names:
+* **AA**: Anthony Arendt; **DB**: David Beck; **JD**: James Douglass; **TE**: Tyler Erikson; **RF**: Rob Fatland; **BH**: Ben Hudson; **CK**: Catherine Kuhn; **RL**: Randy LeVeque; **EM**: Emilio Mayorga; **DS**: Langung "Don" Setiawan; **DS**: David Shean; **AS**: Allison Smith; **BW**: Ben Weinstein
+
 # DAY 1: Monday November 14 
 
-| Time          | Activity / Session    | Location  | 
-|:-------------:|:-------------:|:-------------:|
-| 9:00 - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | 
-| 9:30 - 10:30 am | Introduction to data science tools and frameworks | conference room |
-| 10:30 - 11:00 am | coffee | |
-| 11:00 am - 12:30 pm | Python tools for geosciences: raster data | DSS Meeting Room |
-| 12:30 - 2:00 pm | Lunch break | |
-| 2:00 - 4:30 pm | Google Earth Engine (GEE) introductory lecture | conference room |
-| 4:30 - 4:45 pm | Break | |
-| 4:45 pm - 5:30 pm | set up for Tuesday GEE session | Data Science Studio |
-| evening | Welcome reception | Data Science Studio |
+| Time          | Activity / Session    | Location  | Instructor(s) | 
+|:-------------:|:-------------:|:-------------:|:-------------:|
+| 9:00 - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | AA |
+| 9:30 - 10:30 am | Introduction to data science tools and frameworks | conference room | AA/DB/DS/BW/AS |
+| 10:30 - 11:00 am | coffee | | |
+| 11:00 am - 12:30 pm | Python tools for geosciences: raster data | DSS Meeting Room | JD/EM/DS |
+| 12:30 - 2:00 pm | Lunch break | | |
+| 2:00 - 4:30 pm | Google Earth Engine (GEE) introductory lecture | conference room | TE/CK |
+| 4:30 - 4:45 pm | Break | | |
+| 4:45 pm - 5:30 pm | set up for Tuesday GEE session | Data Science Studio | all |
+| evening | Welcome reception | Data Science Studio | |
 
 # DAY 2: Tuesday November 15
 
