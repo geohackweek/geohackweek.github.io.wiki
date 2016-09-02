@@ -55,7 +55,7 @@ Here is the draft schedule for geohackweek 2016. We are currently developing thi
 
 # Friday November 18
 
-| Time          | Activity / Session  | Location | Instructor(s) | 
+| Time          | Activity / Session  | Location | Instructor | 
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | finalizing project work | DSS Seminar room | all |
 | 10:30 am - 11:00 am | coffee | | |
