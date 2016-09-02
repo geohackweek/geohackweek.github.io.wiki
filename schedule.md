@@ -3,7 +3,7 @@
 Here is the draft schedule for geohackweek 2016. We are currently developing this and it is subject to change. 
 
 ### Legend for Instructor names:
-* **AA**: Anthony Arendt; **DB**: David Beck; **JD**: James Douglass; **TE**: Tyler Erikson; **RF**: Rob Fatland; **JH** Joe Hamman; **BH**: Ben Hudson; **CK**: Catherine Kuhn; **RL**: Randy LeVeque; **EM**: Emilio Mayorga; **DS**: Langung "Don" Setiawan; **DS**: David Shean; **AS**: Allison Smith; **BW**: Ben Weinstein
+* **AA**: Anthony Arendt; **DB**: David Beck; **JD**: James Douglass; **TE**: Tyler Erikson; **RF**: Rob Fatland; **JH** Joe Hamman; **BH**: Ben Hudson; **CK**: Catherine Kuhn; **RL**: Randy LeVeque; **EM**: Emilio Mayorga; **DS**: Landung "Don" Setiawan; **DS**: David Shean; **AS**: Allison Smith; **BW**: Ben Weinstein
 
 # DAY 1: Monday November 14 
 
