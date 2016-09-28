@@ -16,7 +16,7 @@ This wiki is set up for all participants to use, read and edit. All you need is 
 If you are registered for the hack week, please take a minute to do the following:
 
 - Add your name to the [Participants List](Participants) page
-- We have a[hackpad](https://hackpad.com/GeoHack-Week-2016-ItiBN4eZtRU) page!
+- We have a [hackpad](https://hackpad.com/GeoHack-Week-2016-ItiBN4eZtRU) page!
 - New to hacking? There's some guidance [here](Hacking Central)
 - Have some expertise you'd like to share? Let us know at the [Breakouts](Breakouts) page
 - Follow some of the participants on twitter (TBA soon)
