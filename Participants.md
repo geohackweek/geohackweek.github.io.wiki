@@ -1,9 +1,17 @@
 [[home]]
 
 ## Geohackweek Participant list: 2016
+- [George Richardson](http://georgerichardson.net)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/georgerichardson) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/g_r_richardson)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://uk.linkedin.com/in/georgerrichardson)
 
-- [Tyler Erikson](https://plus.google.com/117902213583108780403/posts)[![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/tylere) [![twitter icon](http://uwescience.github.io/AstroData/media/images/twitter-black.png)](http://twitter.com/tylerickson/)
+- [John Dwyer](http://www.jgdwyer.com) ([MIT](http://www.mit.edu)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jgdwyer) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/jgdwyer)
 
 - [Thushara Gunda](http://www.vanderbilt.edu/viee/profiles/thushara_gunda.php) ([Vanderbilt University](http://vanderbilt.edu/)) 
-[![github icon](http://uwescience.github.io/AstroData/media/images/github-black.png)](https://github.com/gundat)
-[![linkedin icon](http://i.imgur.com/CESU50A.png)](https://www.linkedin.com/in/thushara-gunda-27b4b422)
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gundat)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/thushara-gunda-27b4b422)
+
+- [Tyler Erikson](https://plus.google.com/117902213583108780403/posts)[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tylere) [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](http://twitter.com/tylerickson/)
