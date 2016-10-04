@@ -1,6 +1,11 @@
 [[home]]
 
 ## Geohackweek Participant list: 2016
+
+- [Anna Scott](http://gottscott.github.io/) ([Johns Hopkins University](https://igert.wse.jhu.edu/anna-scott/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
+
 - [George Richardson](http://georgerichardson.net)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/georgerichardson) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/g_r_richardson)
@@ -10,8 +15,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jgdwyer) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/jgdwyer)
 
+- [Salvatore G. Candela](http://Offtofindadventure.com) ([OSU/BPCRC]( http://bpcrc.osu.edu))  [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scandelaOSU)  [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ToFindAdventure) [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/salvatorecandela)
+
 - [Thushara Gunda](http://www.vanderbilt.edu/viee/profiles/thushara_gunda.php) ([Vanderbilt University](http://vanderbilt.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gundat)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/thushara-gunda-27b4b422)
 
-- [Tyler Erikson](https://plus.google.com/117902213583108780403/posts)[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tylere) [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](http://twitter.com/tylerickson/)
+- [Tyler Erikson](https://plus.google.com/117902213583108780403/posts) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tylere) [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](http://twitter.com/tylerickson/)
