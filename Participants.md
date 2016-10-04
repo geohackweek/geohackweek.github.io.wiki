@@ -6,6 +6,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
 
+- Fred Lott ([King County](http://www.kingcounty.gov/depts/dnrp/wlr/sections-programs/river-floodplain-section.aspx))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/flott) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fredlott)
+
 - [George Richardson](http://georgerichardson.net)
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/georgerichardson) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/g_r_richardson)
