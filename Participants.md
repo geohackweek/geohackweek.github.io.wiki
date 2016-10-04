@@ -2,6 +2,9 @@
 
 ## Geohackweek Participant list: 2016
 
+- Amaury Dehecq ([Jet Propulsion Laboratory](https://science.jpl.nasa.gov/EarthScience/SeaLevelIce/index.cfm))
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amaury-dehecq-073426116)
+
 - [Anna Scott](http://gottscott.github.io/) ([Johns Hopkins University](https://igert.wse.jhu.edu/anna-scott/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
