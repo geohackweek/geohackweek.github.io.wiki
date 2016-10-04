@@ -15,6 +15,11 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/g_r_richardson)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://uk.linkedin.com/in/georgerrichardson)
 
+- [Iliyana Dobreva](http://geography.tamu.edu/people/students/dobrevailiyana.html) ([Texas A&M University]( https://geography.tamu.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/iliyanadobreva)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/IliyanaDobreva)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/iliyana-dobreva-7ba2024a)
+
 - [Joel Masselink](https://about.me/joelmasselink) ([Vulcan Technology](http://www.vulcan.com/Technology)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jmasselink) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/j_masselink)
