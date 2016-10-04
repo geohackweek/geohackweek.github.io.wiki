@@ -11,6 +11,11 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/g_r_richardson)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://uk.linkedin.com/in/georgerrichardson)
 
+- [Joel Masselink](https://about.me/joelmasselink) ([Vulcan Technology](http://www.vulcan.com/Technology)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jmasselink) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/j_masselink)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://linkedin.com/in/jmasselink)
+
 - [John Dwyer](http://www.jgdwyer.com) ([MIT](http://www.mit.edu)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jgdwyer) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/jgdwyer)
