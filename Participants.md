@@ -36,6 +36,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lpiep) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/logan-piepmeier-09545b25)
 
+- Rajarshi Roychowdhury ([University of Massachusetts - Amherst](https://www.geo.umass.edu/climate/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/xcitech) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/rajarshi-roychowdhury-1a2b6220)
+
 - [Salvatore G. Candela](http://Offtofindadventure.com) ([OSU/BPCRC]( http://bpcrc.osu.edu))  [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scandelaOSU)  [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ToFindAdventure) [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/salvatorecandela)
 
 - [Thushara Gunda](http://www.vanderbilt.edu/viee/profiles/thushara_gunda.php) ([Vanderbilt University](http://vanderbilt.edu/)) 
