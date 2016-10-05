@@ -23,6 +23,10 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/IliyanaDobreva)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/iliyana-dobreva-7ba2024a)
 
+- [Jessica Scheick](https://climatechange.umaine.edu/people/profile/jessica_scheick) ([Climate Change Institute/University of Maine](https://climatechange.umaine.edu,https://umaine.edu/earthclimate/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/JessicaS11) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/JessicaScheick)
+
 - [Joel Masselink](https://about.me/joelmasselink) ([Vulcan Technology](http://www.vulcan.com/Technology)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jmasselink) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/j_masselink)
