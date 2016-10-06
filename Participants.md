@@ -9,7 +9,7 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
 
-- [Chris Tasich] ([Vanderbilt University](http://www.vanderbilt.edu/ISEEBangladesh/)) 
+- Chris Tasich ([Vanderbilt University](http://www.vanderbilt.edu/ISEEBangladesh/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ctasich) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ctasich)
 
