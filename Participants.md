@@ -50,4 +50,8 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gundat)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/thushara-gunda-27b4b422)
 
+- [Tony Cannistra](http://www.anthonycannistra.com) ([University of Washington Department of Biology](http://www.biology.washington.edu)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](http://github.com/acannistra) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/tonycannistra)
+
 - [Tyler Erikson](https://plus.google.com/117902213583108780403/posts) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tylere) [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](http://twitter.com/tylerickson/)
