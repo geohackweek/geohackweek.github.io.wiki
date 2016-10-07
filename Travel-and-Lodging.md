@@ -6,6 +6,6 @@ Seattle-Tacoma International Airport is offers a range of connection to the Univ
 
 # Lodging 
 
-The University of Washington maintains as list of hotels near campus on its [website](http://fyp.washington.edu/getting-started-at-the-university-of-washington/transportation-options/hotel-accommodations/)
+The University of Washington maintains a list of hotels near campus on its [website](http://fyp.washington.edu/getting-started-at-the-university-of-washington/transportation-options/hotel-accommodations/)
 
 
