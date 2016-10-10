@@ -66,3 +66,6 @@
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/tonycannistra)
 
 - [Tyler Erikson](https://plus.google.com/117902213583108780403/posts) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tylere) [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](http://twitter.com/tylerickson/)
+
+- [Zach Lifton](http://www.tectonics.eas.gatech.edu/zlifton/) ([Geosyntec Consultants](http://geosyntec.com/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/zlifton)
