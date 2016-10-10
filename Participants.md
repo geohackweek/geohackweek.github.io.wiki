@@ -5,6 +5,10 @@
 - Amaury Dehecq ([Jet Propulsion Laboratory](https://science.jpl.nasa.gov/EarthScience/SeaLevelIce/index.cfm))
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amaury-dehecq-073426116)
 
+- AMIRA CHOWYUK ([UW - BIOFUELS AND BIOPRODUCTS LAB](http://depts.washington.edu/sfrbbl/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/anchowyu)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amira-chowyuk-815b3554?trk=nav_responsive_tab_profile_pic)
+
 - [Anna Scott](http://gottscott.github.io/) ([Johns Hopkins University](https://igert.wse.jhu.edu/anna-scott/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
@@ -49,6 +53,9 @@
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/rajarshi-roychowdhury-1a2b6220)
 
 - [Salvatore G. Candela](http://Offtofindadventure.com) ([OSU/BPCRC]( http://bpcrc.osu.edu))  [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scandelaOSU)  [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ToFindAdventure) [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/salvatorecandela)
+
+- [Sam Hooper](http://www.samhooperstudio.com) ([Kennedy Geospatial Lab, Oregon State University](http://geotrendr.ceoas.oregonstate.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/smHooper)
 
 - [Thushara Gunda](http://www.vanderbilt.edu/viee/profiles/thushara_gunda.php) ([Vanderbilt University](http://vanderbilt.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gundat)
