@@ -9,6 +9,11 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/anchowyu)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amira-chowyuk-815b3554?trk=nav_responsive_tab_profile_pic)
 
+- Andre Perkins ([University of Washington Dept. of Atmospheric Sciences](http://www.atmos.washington.edu/~hakim/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/frodre) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/frodre)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/w-andre-perkins-95bb8753)
+
 - [Anna Scott](http://gottscott.github.io/) ([Johns Hopkins University](https://igert.wse.jhu.edu/anna-scott/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
