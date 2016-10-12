@@ -5,7 +5,7 @@
 - Amaury Dehecq ([Jet Propulsion Laboratory](https://science.jpl.nasa.gov/EarthScience/SeaLevelIce/index.cfm))
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amaury-dehecq-073426116)
 
-- AMIRA CHOWYUK ([UW - BIOFUELS AND BIOPRODUCTS LAB](http://depts.washington.edu/sfrbbl/)) 
+- Amira Chowyuk ([UW - BIOFUELS AND BIOPRODUCTS LAB](http://depts.washington.edu/sfrbbl/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/anchowyu)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amira-chowyuk-815b3554?trk=nav_responsive_tab_profile_pic)
 
