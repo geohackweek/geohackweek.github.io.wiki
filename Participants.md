@@ -18,6 +18,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gottscott) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/annaunderthesun)
 
+- [Bradford Bates](http://bradfordbates.weebly.com/) ([Surface Dynamics Modeling Lab - The University of Alabama](http://sdml.ua.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/blbates)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/bradfordlbates)
+
 - Chris Tasich ([Vanderbilt University](http://www.vanderbilt.edu/ISEEBangladesh/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ctasich) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ctasich)
