@@ -22,6 +22,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ctasich) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ctasich)
 
+- [Ellie Bash](http://geog.ucalgary.ca/profiles/eleanor-bash) ([University of Calgary](http://geog.ucalgary.ca/)) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/GlacierGirlie?lang=en)
+
 - Fred Lott ([King County](http://www.kingcounty.gov/depts/dnrp/wlr/sections-programs/river-floodplain-section.aspx))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/flott) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fredlott)
