@@ -39,6 +39,11 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/g_r_richardson)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://uk.linkedin.com/in/georgerrichardson)
 
+- Gina Fonseca ([University of Washington | Tacoma](http://www.tacoma.uw.edu/urban-studies/urban-studies-home)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gfcrescioni) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/fon118)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/gina-fonseca-1909b29b?trk=hp-identity-name)
+
 - [Iliyana Dobreva](http://geography.tamu.edu/people/students/dobrevailiyana.html) ([Texas A&M University]( https://geography.tamu.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/iliyanadobreva)
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/IliyanaDobreva)
@@ -56,6 +61,8 @@
 - [John Dwyer](http://www.jgdwyer.com) ([MIT](http://www.mit.edu)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jgdwyer) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/jgdwyer)
+
+- [Laura Hinkelman](http://jisao.washington.edu/researchers/bios/hinkelman) ([University of Washington](http://www.washington.edu))
 
 - Logan Piepmeier ([UW DEOHS](deohs.washington.edu)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lpiep) 
