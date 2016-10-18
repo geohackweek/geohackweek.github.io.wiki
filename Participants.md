@@ -63,6 +63,7 @@
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/jgdwyer)
 
 - [Laura Hinkelman](http://jisao.washington.edu/researchers/bios/hinkelman) ([University of Washington](http://www.washington.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/laurahin) 
 
 - Logan Piepmeier ([UW DEOHS](deohs.washington.edu)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lpiep) 
