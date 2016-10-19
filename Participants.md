@@ -76,6 +76,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/xcitech) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/rajarshi-roychowdhury-1a2b6220)
 
+- Rajiv Veeraraghavan ([University of Washington](http://www.washington.edu)) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://in.linkedin.com/in/rajiv-veeraraghavan-a4297963)
+
 - [Salvatore G. Candela](http://Offtofindadventure.com) ([OSU/BPCRC]( http://bpcrc.osu.edu))  [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scandelaOSU)  [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ToFindAdventure) [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/salvatorecandela)
 
 - [Sam Hooper](http://www.samhooperstudio.com) ([Kennedy Geospatial Lab, Oregon State University](http://geotrendr.ceoas.oregonstate.edu/))
@@ -93,3 +96,6 @@
 
 - [Zach Lifton](http://www.tectonics.eas.gatech.edu/zlifton/) ([Geosyntec Consultants](http://geosyntec.com/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/zlifton)
+
+- Zhuoran Duan ([Pacific Northwest National Laboratory](http://hydrology.pnnl.gov)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/zrduan) 
