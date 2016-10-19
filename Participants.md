@@ -72,6 +72,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lpiep) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/logan-piepmeier-09545b25)
 
+- [Matthew Bechle](https://depts.washington.edu/airqual/people.php) ([University of Washington Dept of Civil & Environmental Engineering](http://www.ce.washington.edu/index.php)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/matthewbechle)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/matthewbechle)
+
 - [Rachel White](http://atmos.washington.edu/~rachel/index.html) ([JISAO, University of Washington](http://jisao.washington.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/rhwhite)
 
