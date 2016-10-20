@@ -90,6 +90,7 @@
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://in.linkedin.com/in/rajiv-veeraraghavan-a4297963)
 
 - Ryan McCarthy ([Weyerhaeuser](http://www.weyerhaeuser.com/timberlands/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://www.github.com/mccarthyryanc)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mccarthyryanc)
 
 - [Salvatore G. Candela](http://Offtofindadventure.com) ([OSU/BPCRC]( http://bpcrc.osu.edu))  [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scandelaOSU)  [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ToFindAdventure) [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/salvatorecandela)
