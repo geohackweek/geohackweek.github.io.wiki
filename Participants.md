@@ -65,6 +65,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jgdwyer) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/jgdwyer)
 
+- Justin Pflug ([University of Washington](http://www.washington.edu/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jupflug)
+
 - [Laura Hinkelman](http://jisao.washington.edu/researchers/bios/hinkelman) ([University of Washington](http://www.washington.edu))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/laurahin) 
 
@@ -86,7 +89,8 @@
 - Rajiv Veeraraghavan ([University of Washington](http://www.washington.edu)) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://in.linkedin.com/in/rajiv-veeraraghavan-a4297963)
 
-- Ryan McCarthy ([Weyerhaeuser](http://www.weyerhaeuser.com/timberlands/))[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mccarthyryanc)
+- Ryan McCarthy ([Weyerhaeuser](http://www.weyerhaeuser.com/timberlands/))
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mccarthyryanc)
 
 - [Salvatore G. Candela](http://Offtofindadventure.com) ([OSU/BPCRC]( http://bpcrc.osu.edu))  [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/scandelaOSU)  [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ToFindAdventure) [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/salvatorecandela)
 
