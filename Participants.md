@@ -33,6 +33,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ellie-b) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/GlacierGirlie?lang=en)
 
+- [Esther Babcock](http://alaska.usgs.gov/staff/staffbio.php?employeeid=733) ([USGS Alaska Science Center](http://alaska.usgs.gov/index.php))
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/USGSglaciology)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/esther-babcock-99a0b0a3?trk=nav_responsive_tab_profile)
+
 - Fred Lott ([King County](http://www.kingcounty.gov/depts/dnrp/wlr/sections-programs/river-floodplain-section.aspx))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/flott) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/fredlott)
