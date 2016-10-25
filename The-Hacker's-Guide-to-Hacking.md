@@ -12,6 +12,6 @@ In a nutshell: a "hack" is a small project that aims to solve a specific problem
 * Start with ideas that are close to home: your graduate work, a project for your company, something you have always been interested in.
 * reach out to other participants: Hacking is a community activity! 
 * start with the simplest things first, and add complexity later
-* Love your neighbor: you might be the person they need to solve their problem, and vice versa
+* Help your neighbor: you might be the person they need to solve their problem, and vice versa
 * When discussing, pitch your explanation to the least experienced hacker in the group, and you'll end up better understanding what you're trying to do
 
