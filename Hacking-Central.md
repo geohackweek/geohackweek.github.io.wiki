@@ -1,5 +1,3 @@
-Your one stop shop for all your hacking needs.
-
 ## Getting Started
 
 * Who are you going to hack with? Here's [the list of your fellow hackers](Participants)
