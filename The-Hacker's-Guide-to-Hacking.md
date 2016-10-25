@@ -1,6 +1,6 @@
 # What is a Hack?
 
-In a nutshell: a "hack" is a small project that aims to solve a specific problem, designed and executed as quickly as possible. Examples of hacks include: 
+In a nutshell: a "hack" is a small project that aims to solve a specific problem using computational tools. Examples of hacks include: 
 * a working demo of a new or modified algorithm (example [here](http://dan.iel.fm/optimize.js/examples/gaussfit/)) 
 * an outline of a larger project, with some key features scoped (example [here](http://briefideas.org/about))
 * a new visualization of an old dataset (for example [here](https://hackpad.com/Whos-making-Space-Warps-work-CqyQUYP53oH))
