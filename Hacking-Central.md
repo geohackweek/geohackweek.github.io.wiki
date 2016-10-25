@@ -24,7 +24,6 @@ Examples of hacks include:
 * What are you going to work on?
   * Here's [the list of hack ideas](https://hackpad.com/GeoHack-Week-2016-ItiBN4eZtRU)
   * Here's [the collection of the hacks already in progress](https://hackpad.com/ep/group/F3MhGE79wYA)
-* New to hacking? [Read this](The-Hacker's-Guide-to-Hacking)
 
 ## Schedule
 
