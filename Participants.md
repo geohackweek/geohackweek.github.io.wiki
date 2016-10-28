@@ -90,7 +90,8 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/xcitech) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/rajarshi-roychowdhury-1a2b6220)
 
-- Rajiv Veeraraghavan ([University of Washington](http://www.washington.edu)) 
+- Rajiv Veeraraghavan ([University of Washington](http://www.washington.edu))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/r1rajiv92) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://in.linkedin.com/in/rajiv-veeraraghavan-a4297963)
 
 - Ryan McCarthy ([Weyerhaeuser](http://www.weyerhaeuser.com/timberlands/))
