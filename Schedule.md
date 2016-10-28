@@ -4,17 +4,17 @@
 
 | Time          | Activity / Session    | Location  | Instructor(s)
 |:-------------:|:-------------:|:-------------:|:-------------:|
-| 9:00 - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | All |
-| 9:30 - 11:00 am | Access to geospatial data on AWS | DSS Meeting Room | Rob Fatland, Amanda Tan |
-| 9:30 - 11:00 am | git/Github for beginners | DSS Seminar Room | Ben Weinstein, Ian Rose |
+| 9:00 am - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | All |
+| 9:30 am - 11:00 am | Access to geospatial data on AWS | DSS Meeting Room | Rob Fatland, Amanda Tan |
+| 9:30 am - 11:00 am | git/Github for beginners | DSS Seminar Room | Ben Weinstein, Ian Rose |
 | 11:15 am - 12:30 pm | Python basics, Jupyter Notebooks, Anaconda | DSS Seminar Room | Anthony Arendt, Landung "Don" Setiawan, Ben Hudson |
 | 11:15 am - 12:30 pm | Advanced git/github, docker | DSS Meeting Room | Allison Smith, Ben Weinstein, Ian Rose |
 | 12:30 pm - 1:30 pm | Lunch break | | |
 | 1:30 pm - 3:00 pm | Python tools for raster data | DSS Seminar Room | James Douglass, Ben Hudson |
 | 1:30 pm - 3:00 pm | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
-| 3:30 - 4:30 pm | Google Earth Engine (GEE) introductory lecture | conference room | Tyler Erikson, Catherine Kuhn |
-| 4:30 - 4:45 pm | Break | | |
-| 4:45 pm - 5:30 pm | set up for Tuesday GEE session | conference room | All |
+| 3:30 pm - 4:25 pm | Google Earth Engine (GEE) introductory (lecture) | conference room | Tyler Erikson, Nick Clinton |
+| 4:25 pm - 4:35 pm | Break | | |
+| 4:35 pm - 5:30 pm | GEE Code Editor GUI / Javascript API (hands-on) | conference room | Tyler Erikson, Nick Clinton |
 | evening | Welcome reception | Data Science Studio | | |
 
 # DAY 2: Tuesday November 15
@@ -23,24 +23,24 @@
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 10:30 am | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
 | 9:00 am - 10:30 am | Python tools for raster data | DSS Seminar Room | James Douglass, Ben Hudson |
-| 10:45 am - 12:15 pm  | GEE workshop (Python API)| DSS Meeting Room | Tyler Erikson |
-| 10:45 am - 12:15 pm  | GEE workshop (JavaScript API)| DSS Seminar Room | Catherine Kuhn |
-| 12:30 - 2:00 pm | Lunch break | | |
-| 2:00 - 5:30 pm | Open session and GEE API hackathon | Data Science Studio | All |
+| 10:45 am - 12:15 pm  | Earth Engine Python API + Jupyter | DSS Meeting Room | Tyler Erikson |
+| 10:45 am - 12:15 pm  | Advanced concepts with the Javascript API | DSS Seminar Room | Nick Clinton |
+| 12:30 pm - 2:00 pm | Lunch break | | |
+| 2:00 pm - 5:30 pm | Open session and GEE API hackathon | Data Science Studio | All |
 | evening | free | | | |
 
 # DAY 3: Wednesday November 16
 
 | Time          | Activity / Session    | Location  | Instructor
 |:-------------:|:-------------:|:-------------:|:-------------:|
-| 9:00 am -10:30 am | Multidimensional array analysis | DSS Meeting Room | Joe Hamman, Anthony Arendt |
-| 9:00 am -10:30 am | Geoscience visualization tools | DSS Seminar Room | Randy LeVeque, Ben Hudson, Rob Fatland |
+| 9:00 am - 10:30 am | Multidimensional array analysis | DSS Meeting Room | Joe Hamman, Anthony Arendt |
+| 9:00 am - 10:30 am | Geoscience visualization tools | DSS Seminar Room | Randy LeVeque, Ben Hudson, Rob Fatland |
 | 10:45 am - 12:15 pm | Multidimensional array analysis | DSS Meeting Room | Joe Hamman, Anthony Arendt |
 | 11:45 am - 12:15 pm | Geoscience visualization tools | DSS Seminar Room | Randy LeVeque, Ben Hudson, Rob Fatland
 | 12:30 pm - 1:30 pm | Lunch break | | |
-| 1:30 - 4:00 pm | open session and project work | Data Science Studio | All |
-| 4:30 - 5:30 pm | School of Environmental and Forest Science (SEFS) Seminar | forestry building  | |
-| 5:30 - 7 pm | SEFS reception | forestry building | | |
+| 1:30 pm - 4:00 pm | open session and project work | Data Science Studio | All |
+| 4:30 pm - 5:30 pm | School of Environmental and Forest Science (SEFS) Seminar | forestry building  | |
+| 5:30 pm - 7 pm | SEFS reception | forestry building | | |
 
 # DAY 4: Thursday November 17
 
