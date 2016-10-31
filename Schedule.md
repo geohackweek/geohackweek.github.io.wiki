@@ -5,10 +5,10 @@
 | Time          | Activity / Session    | Location  | Instructor(s)
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | All |
-| 9:30 am - 11:00 am | Access to geospatial data on AWS | DSS Meeting Room | Rob Fatland, Amanda Tan |
-| 9:30 am - 11:00 am | git/Github for beginners | DSS Seminar Room | Ben Weinstein, Ian Rose |
-| 11:15 am - 12:30 pm | Python basics, Jupyter Notebooks, Anaconda | DSS Seminar Room | Anthony Arendt, Landung "Don" Setiawan, Ben Hudson |
-| 11:15 am - 12:30 pm | Advanced git/github, docker | DSS Meeting Room | Allison Smith, Ben Weinstein, Ian Rose |
+| 9:30 am - 11:00 am | Python basics, docker, conda, Jupyter Notebooks | DSS Meeting Room | Ian Rose, Landung "Don" Setiawan, Allison Smith, Rob Fatland |
+| 9:30 am - 11:00 am | git/Github | DSS Seminar Room | Ben Weinstein, Ian Rose |
+| 11:15 am - 12:30 pm | Python basics, docker, conda, Jupyter Notebooks | DSS Seminar Room | Ian Rose, Landung "Don" Setiawan, Allison Smith, Rob Fatland |
+| 11:15 am - 12:30 pm | git/Github  | DSS Meeting Room | Ben Weinstein, Ian Rose |
 | 12:30 pm - 1:30 pm | Lunch break | | |
 | 1:30 pm - 3:00 pm | Python tools for raster data | DSS Seminar Room | James Douglass, Ben Hudson |
 | 1:30 pm - 3:00 pm | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
