@@ -29,6 +29,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ctasich) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/ctasich)
 
+- Christiana Ade ([NC State University Marine, Earth, Atmospheric Science Dept]( https://meas.sciences.ncsu.edu/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)]( https://github.com/cade92) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)]( https://www.linkedin.com/in/christiana-ade-92293412a?trk=prof-samename-name)
+
 - [Ellie Bash](http://geog.ucalgary.ca/profiles/eleanor-bash) ([University of Calgary](http://geog.ucalgary.ca/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ellie-b) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/GlacierGirlie?lang=en)
