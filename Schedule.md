@@ -15,7 +15,7 @@
 | 1:30 pm - 3:00 pm | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
 | 3:30 pm - 4:25 pm | Google Earth Engine (GEE) introductory (lecture) | Forestry conference room | Tyler Erikson, Nick Clinton |
 | 4:25 pm - 4:35 pm | Break | | |
-| 4:35 pm - 5:50 pm | GEE Code Editor GUI / Javascript API (hands-on) | Active Learning Classroom | Tyler Erikson, Nick Clinton |
+| 4:35 pm - 5:50 pm | GEE Code Editor GUI / Javascript API (hands-on) | Active Learning Classroom | Tyler Erickson, Nick Clinton |
 | 6:00 pm | Welcome reception (dinner and drinks, provided) | Data Science Studio | | |
 
 # DAY 2: Tuesday November 15
@@ -25,10 +25,10 @@
 | 8:15 am - 9:00 am | Breakfast (provided) | Data Science Studio | All |
 | 9:00 am - 10:30 am | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
 | 9:00 am - 10:30 am | Python tools for raster data | DSS Seminar Room | James Douglass, Ben Hudson |
-| 10:45 am - 12:15 pm  | Earth Engine Python API + Jupyter | DSS Meeting Room | Tyler Erikson |
+| 10:45 am - 12:15 pm  | Earth Engine Python API + Jupyter | DSS Meeting Room | Tyler Erickson |
 | 10:45 am - 12:15 pm  | Advanced concepts with the Javascript API | DSS Seminar Room | Nick Clinton |
 | 12:30 pm - 2:00 pm | Lunch (provided) | Data Science Studio | All |
-| 2:00 pm - 5:30 pm | Open session and GEE API hackathon | Data Science Studio | All |
+| 2:00 pm - 5:30 pm | Open session and GEE API hackathon | Data Science Studio | Tyler Erickson, Nick Clinton, Catherine Kuhn |
 | evening | free | | | |
 
 # DAY 3: Wednesday November 16
