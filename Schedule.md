@@ -5,11 +5,11 @@
 | Time          | Activity / Session    | Location  | Instructor(s)
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | 9:00 am - 9:30 am | Icebreaker and team networking to share project ideas | Data Science Studio | All |
-| 9:30 am - 11:00 am | Python basics, docker, conda, Jupyter Notebooks | DSS Meeting Room | Ian Rose, Landung "Don" Setiawan, Allison Smith, Rob Fatland |
-| 9:30 am - 11:00 am | git/Github | DSS Seminar Room | Ben Weinstein, Ian Rose |
-| 11:15 am - 12:30 pm | Python basics, docker, conda, Jupyter Notebooks | DSS Seminar Room | Ian Rose, Landung "Don" Setiawan, Allison Smith, Rob Fatland |
-| 11:15 am - 12:30 pm | git/Github  | DSS Meeting Room | Ben Weinstein, Ian Rose |
-| 12:30 pm - 1:30 pm | Lunch break | | |
+| 9:30 am - 11:00 am | git/GitHub | DSS Meeting Room | Bernease Herman, Catherine Kuhn |
+| 9:30 am - 11:00 am | git/GitHub | DSS Seminar Room | Ben Weinstein, Ian Rose |
+| 11:15 am - 12:15 pm | Python basics, docker, conda, Jupyter Notebooks | DSS Seminar Room | Ian Rose, Landung "Don" Setiawan, Allison Smith, Rob Fatland |
+| 11:15 am - 12:15 pm | Python basics, docker, conda, Jupyter Notebooks | DSS Meeting Room | Ian Rose, Landung "Don" Setiawan, Allison Smith, Rob Fatland |
+| 12:15 pm - 1:15 pm | Lunch break | | |
 | 1:30 pm - 3:00 pm | Python tools for raster data | DSS Seminar Room | James Douglass, Ben Hudson |
 | 1:30 pm - 3:00 pm | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
 | 3:30 pm - 4:25 pm | Google Earth Engine (GEE) introductory (lecture) | conference room | Tyler Erikson, Nick Clinton |
