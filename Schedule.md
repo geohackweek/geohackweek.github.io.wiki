@@ -13,9 +13,9 @@
 | 12:15 pm - 1:15 pm | Lunch (provided) | Data Science Studio | All |
 | 1:30 pm - 3:00 pm | Python tools for raster data | DSS Seminar Room | James Douglass, Ben Hudson |
 | 1:30 pm - 3:00 pm | Python tools for vector data | DSS Meeting Room | Emilio Mayorga, Landung "Don" Setiawan |
-| 3:30 pm - 4:25 pm | Google Earth Engine (GEE) introductory (lecture) | Forestry conference room | Tyler Erikson, Nick Clinton |
+| 3:30 pm - 4:25 pm | Google Earth Engine (GEE) introductory (lecture) | Anderson 223 | Tyler Erikson, Nick Clinton |
 | 4:25 pm - 4:35 pm | Break | | |
-| 4:35 pm - 5:50 pm | GEE Code Editor GUI / Javascript API (hands-on) | Active Learning Classroom | Tyler Erickson, Nick Clinton |
+| 4:35 pm - 5:50 pm | GEE Code Editor GUI / Javascript API (hands-on) | Odegaard Undergraduate Library 136| Tyler Erickson, Nick Clinton |
 | 6:00 pm | Welcome reception (dinner and drinks, provided) | Data Science Studio | | |
 
 # DAY 2: Tuesday November 15
