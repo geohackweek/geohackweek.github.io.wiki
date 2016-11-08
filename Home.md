@@ -7,6 +7,7 @@ The geohackweek will take place from Nov 14-18 at the University of Washington's
 - Doors open at 8:30am each morning (Monday-Friday), and we will start the morning sessions at **9:00am sharp.**
 - more information here regarding location of Wednesday reception, etc.
 - The schedule for Geohackweek 2016 can be found on the [Schedule](Schedule) page
+- Breakfast and lunch is provided for all days. Monday will feature dinner as well. 
 - For information on wireless access, you can either use Eduroam, if it's available to you, or we'll give you guest access to the UW network on the first day
 
 ### More Information
