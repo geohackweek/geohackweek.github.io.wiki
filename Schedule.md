@@ -41,9 +41,9 @@
 | 10:45 am - 12:15 pm | Multidimensional array analysis | DSS Meeting Room | Joe Hamman, Anthony Arendt |
 | 11:45 am - 12:15 pm | Geoscience visualization tools | DSS Seminar Room | Randy LeVeque, Ben Hudson, Rob Fatland
 | 12:30 pm - 1:30 pm | Lunch (provided) | Data Science Studio | All |
-| 1:30 pm - 4:00 pm | open session and project work | Data Science Studio | All |
-| 4:30 pm - 5:30 pm | School of Environmental and Forest Science (SEFS) Seminar | forestry building  | |
-| 5:30 pm - 7 pm | SEFS reception | forestry building | | |
+| 1:30 pm - 3:15 pm | open session and project work | Data Science Studio | All |
+| 3:30 pm - 4:20 pm | School of Environmental and Forest Science (SEFS) Seminar | Anderson 223  | |
+| 4:30 pm - 5:30 pm | SEFS reception | Anderson 223 | | |
 
 # DAY 4: Thursday November 17
 
