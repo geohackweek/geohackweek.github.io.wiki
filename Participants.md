@@ -99,6 +99,9 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/matthewbechle)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/matthewbechle)
 
+- [Meghan Halabisky](http://students.washington.edu/halabisk/) ([University of Washington, Remote Sensing and Geospatial Analysis Lab](http://depts.washington.edu/rsgal/team.html)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/halabisk) 
+
 - [Rachel White](http://atmos.washington.edu/~rachel/index.html) ([JISAO, University of Washington](http://jisao.washington.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/rhwhite)
 
