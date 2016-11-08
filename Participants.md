@@ -34,6 +34,11 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)]( https://github.com/cade92) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)]( https://www.linkedin.com/in/christiana-ade-92293412a?trk=prof-samename-name)
 
+- [Dan Amrhein](http://www.mit.edu/~amrhein) ([University of Washington Ocean and Atmospheric Sciences](http://www.ocean.washington.edu)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/amrhein) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/paleopo)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/danamrhein)
+
 - [Ellie Bash](http://geog.ucalgary.ca/profiles/eleanor-bash) ([University of Calgary](http://geog.ucalgary.ca/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ellie-b) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/GlacierGirlie?lang=en)
