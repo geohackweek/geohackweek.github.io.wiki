@@ -3,6 +3,7 @@
 ## Geohackweek Participant list: 2016
 
 - Amaury Dehecq ([Jet Propulsion Laboratory](https://science.jpl.nasa.gov/EarthScience/SeaLevelIce/index.cfm))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/adehecq)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/amaury-dehecq-073426116)
 
 - Amira Chowyuk ([UW - BIOFUELS AND BIOPRODUCTS LAB](http://depts.washington.edu/sfrbbl/)) 
@@ -65,6 +66,7 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/JessicaScheick)
 
 - JINGYAN YANG
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jingyany)
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/yjy828)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/jingyany)
 
