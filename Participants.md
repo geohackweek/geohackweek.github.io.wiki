@@ -64,6 +64,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/JessicaS11) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/JessicaScheick)
 
+- JINGYAN YANG
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/yjy828)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/jingyany)
+
 - [Joel Masselink](https://about.me/joelmasselink) ([Vulcan Technology](http://www.vulcan.com/Technology)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jmasselink) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/j_masselink)
@@ -106,6 +110,11 @@
 
 - [Sam Hooper](http://www.samhooperstudio.com) ([Kennedy Geospatial Lab, Oregon State University](http://geotrendr.ceoas.oregonstate.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/smHooper)
+
+- [Sara E. Jenkins]( https://www.eoas.ubc.ca/people/sarajenkins) ([The University of British Columbia]( https://www.eoas.ubc.ca/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](GITHUB_ACCOUNT_LINK) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)]( https://twitter.com/saralizjay)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)]( https://ca.linkedin.com/in/saralizjenkins)
 
 - [Thushara Gunda](http://www.vanderbilt.edu/viee/profiles/thushara_gunda.php) ([Vanderbilt University](http://vanderbilt.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gundat)
