@@ -39,6 +39,7 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/GlacierGirlie?lang=en)
 
 - [Esther Babcock](http://alaska.usgs.gov/staff/staffbio.php?employeeid=733) ([USGS Alaska Science Center](http://alaska.usgs.gov/index.php))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/eb196) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/USGSglaciology)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/esther-babcock-99a0b0a3?trk=nav_responsive_tab_profile)
 
