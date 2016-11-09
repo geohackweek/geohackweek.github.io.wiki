@@ -71,7 +71,7 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/JessicaS11) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/JessicaScheick)
 
-- JINGYAN YANG
+- Jingyan Yang ([University of Washington](http://www.washington.edu/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jingyany)
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/yjy828)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/jingyany)
