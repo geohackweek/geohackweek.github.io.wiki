@@ -17,8 +17,11 @@
 - Slack: [https://geohackweek2016.slack.com](https://geohackweek2016.slack.com)
 
 ### Pre-event preparation:
-- Please arrive with your laptop ready for tutorial and project work, following our instructions [here](https://geohackweek.github.io/preliminary/). Contact us on Slack (#preliminary_setup) if you have any difficulties.
-    - [ ] Docker working?
+- Please arrive with your laptop ready for tutorial and project work, following our instructions [here](https://geohackweek.github.io/preliminary/). Contact us on Slack (#preliminary_setup) if you have any difficulties. Checklist:
+    - [X] Have you installed and successfully tested Docker? If you are not using Docker, do you have a working local version of Python installed (using conda?).
+    - [X] Did you sign up for a Google Earth Engine account?
+    - [X] Did you request a SageMathCloud account?
+    - [X] Do you have a GitHub account?
 - If you haven't done so already, please add your name to the [Participants List](Participants) page (send information to @lsetiawan on slack)
 - review the [Project Guidelines](Project-Guidelines)
 
