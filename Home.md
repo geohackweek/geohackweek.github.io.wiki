@@ -23,6 +23,6 @@
     - [X] Did you request a SageMathCloud account?
     - [X] Do you have a GitHub account?
 - If you haven't done so already, please add your name to the [Participants List](Participants) page (send information to @lsetiawan on slack)
-- review the [Project Guidelines](Project-Guidelines)
+- review the [Project Guidelines](Project-Guidelines) and begin communicating with organizers and other participants about possible project ideas
 
 
