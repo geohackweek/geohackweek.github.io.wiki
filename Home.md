@@ -1,7 +1,8 @@
 #  geohackweek 2016 Wiki
 
 ### Quick Info
-- Geohackweek will take place **Mon-Fri, Nov 14-18** in the **eScience Institute's Data Science Studio**, located on the 6th floor of the **[Physics/Astronomy Tower]**(http://osm.org/go/WIdQNqJT2-?layers=C&m=) at the University of Washington.- Doors open at 8:15 am each morning (Monday-Friday). Breakfast and coffee will be provided until 9 am and we will start the morning sessions at **9:00 am sharp.** 
+- Geohackweek will take place **Mon-Fri, Nov 14-18** in the **eScience Institute's Data Science Studio**, located on the 6th floor of the **[Physics/Astronomy Tower](http://osm.org/go/WIdQNqJT2-?layers=C&m=)** at the University of Washington.
+- Doors open at 8:15 am each morning (Monday-Friday). Breakfast and coffee will be provided until 9 am and we will start the morning sessions at **9:00 am sharp.** 
 - due to space limitations, only registered geohack participants will be allowed to attend the tutorials and open working sessions. The Google Earth engine introductory lecture is open to the public.
 -participants are expected to attend all scheduled geohack activities. Contact an organizer if any circumstances prevent you from attending.
 
@@ -18,6 +19,6 @@
 ### Pre-event preparation:
 - Please arrive with your laptop ready for tutorial and project work, following our instructions [here](https://geohackweek.github.io/preliminary/). Contact us on Slack (#preliminary_setup) if you have any difficulties.
 - If you haven't done so already, please add your name to the [Participants List](Participants) page
-- review the [Project Guidelines](Projects]
+- review the [Project Guidelines](Project_guidelines)
 
 
