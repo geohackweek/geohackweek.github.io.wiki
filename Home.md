@@ -19,6 +19,6 @@
 ### Pre-event preparation:
 - Please arrive with your laptop ready for tutorial and project work, following our instructions [here](https://geohackweek.github.io/preliminary/). Contact us on Slack (#preliminary_setup) if you have any difficulties.
 - If you haven't done so already, please add your name to the [Participants List](Participants) page
-- review the [Project Guidelines](Project_guidelines)
+- review the [Project Guidelines](Project-Guidelines)
 
 
