@@ -102,6 +102,10 @@
 - [Meghan Halabisky](http://students.washington.edu/halabisk/) ([University of Washington, Remote Sensing and Geospatial Analysis Lab](http://depts.washington.edu/rsgal/team.html)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/halabisk) 
 
+- Phoebe Merritt Addison ([SpatialDev] (http://spatialdev.com)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/phoebe108) 
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/phoebe-merritt-addison-8a288952)
+
 - [Rachel White](http://atmos.washington.edu/~rachel/index.html) ([JISAO, University of Washington](http://jisao.washington.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/rhwhite)
 
