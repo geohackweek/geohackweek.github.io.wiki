@@ -17,6 +17,7 @@
 - Slack: [https://geohackweek2016.slack.com](https://geohackweek2016.slack.com)
 
 ### Pre-event preparation:
+- Please review our [Code of Conduct](Code of Conduct). 
 - Please arrive with your laptop ready for tutorial and project work, following our instructions [here](https://geohackweek.github.io/preliminary/). Contact us on Slack (#preliminary_setup) if you have any difficulties. Checklist:
     - [X] Have you installed and successfully tested Docker? If you are not using Docker, do you have a working local version of Python installed (using conda?).
     - [X] Did you sign up for a Google Earth Engine account?
