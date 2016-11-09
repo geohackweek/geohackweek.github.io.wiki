@@ -25,4 +25,4 @@ Since hacking is by definition a collaborative process, we encourage you to form
 
 ## Overall Goals
 
-Apart from the required elements listed above, no one will be "graded" on their project work. We do not expect you to make significant contributions to data science after five days. It is far more important to us that you focus on learning collaborative methods of software development, through effective use of GitHub. Try to build a foundation that you can build on over time after our event is over.
+Apart from the required elements listed above, no one will be "graded" on their project work. We do not expect you to make significant contributions to data science after five days. It is far more important to us that you focus on learning collaborative methods of software development, through effective use of GitHub. Try to build a foundation that you can build on over time after our event has ended.
