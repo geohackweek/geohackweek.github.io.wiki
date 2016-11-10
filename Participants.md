@@ -88,6 +88,9 @@
 - Justin Pflug ([University of Washington](http://www.washington.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/jupflug)
 
+- Keala Hagmann (Applegate Forestry, LLC) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/khagmann)
+
 - [Laura Hinkelman](http://jisao.washington.edu/researchers/bios/hinkelman) ([University of Washington](http://www.washington.edu))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/laurahin) 
 
