@@ -9,6 +9,7 @@
 ### Food
 - Breakfast and lunch is provided for all days. Coffee and snacks will be available throughout each day.
 - Dinner and drinks will be provided on Monday. There will be a reception on Wednesday evening with drinks provided. Participants are expected to take care of their own dinners Tuesday through Friday.
+- If you plan to drink alcohol at our catered events, please be sure to bring ID as the bartenders are required to check.
 - contact an organizer if you have dietary restrictions and we can provide additional information.
 
 ### Internet access and communication
