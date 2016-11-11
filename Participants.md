@@ -35,6 +35,10 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/paleopo)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/danamrhein)
 
+- Elle (Zhengxin) Lang ([University of Washington](http://www.washington.edu/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ellelang) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/ElleEllelang)
+
 - [Ellie Bash](http://geog.ucalgary.ca/profiles/eleanor-bash) ([University of Calgary](http://geog.ucalgary.ca/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/ellie-b) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/GlacierGirlie?lang=en)
