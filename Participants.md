@@ -124,6 +124,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/r1rajiv92) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://in.linkedin.com/in/rajiv-veeraraghavan-a4297963)
 
+- Richard McGovern ([University of Washington Applied Physics Lab](http://www.apl.uw.edu/)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/richardwmcgovern)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/richard-mcgovern-a722ab25?trk=hp-identity-name)
+
 - Ryan McCarthy ([Weyerhaeuser](http://www.weyerhaeuser.com/timberlands/))
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://www.github.com/mccarthyryanc)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/mccarthyryanc)
