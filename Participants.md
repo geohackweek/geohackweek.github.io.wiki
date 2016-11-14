@@ -142,6 +142,10 @@
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)]( https://twitter.com/saralizjay)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)]( https://ca.linkedin.com/in/saralizjenkins)
 
+- [StevenShi](https://github.com/stevenshi-uw) (University of Washington, Geography (Undergraduate)) 
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/stevenshi-uw)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/steven-shi-uw?trk=hp-identity-photo)
+
 - [Thushara Gunda](http://www.vanderbilt.edu/viee/profiles/thushara_gunda.php) ([Vanderbilt University](http://vanderbilt.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/gundat)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/thushara-gunda-27b4b422)
