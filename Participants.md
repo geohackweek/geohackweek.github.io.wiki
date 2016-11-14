@@ -22,7 +22,7 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/blbates)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/bradfordlbates)
 
-- [Chenyu Zhang (Diana)] (NA) ([UW MS Data Science] ( https://www.datasciencemasters.uw.edu/)) 
+- Chenyu Zhang (Diana) ([UW MS Data Science] ( https://www.datasciencemasters.uw.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/dianachenyu) 
 [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/dianachenyu)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://www.linkedin.com/in/dianachenyu)
