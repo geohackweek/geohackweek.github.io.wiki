@@ -117,6 +117,8 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/phoebe108) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/phoebe-merritt-addison-8a288952)
 
+- [Ralph Haugerud] (http://geomaps.wr.usgs.gov/pacnw/index.html)  ([U.S. Geological Survey](https://www.usgs.gov/))
+
 - [Rachel White](http://atmos.washington.edu/~rachel/index.html) ([JISAO, University of Washington](http://jisao.washington.edu/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/rhwhite)
 
@@ -159,6 +161,11 @@
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](http://linkedin.com/in/tonycannistra)
 
 - [Tyler Erikson](https://plus.google.com/117902213583108780403/posts) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/tylere) [![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](http://twitter.com/tylerickson/)
+
+- [William "Ryan" Currier](http://depts.washington.edu/mtnhydr/people/wcurrier.shtml) ([University of Washington Mountain Hydrology Research Group](http://depts.washington.edu/mtnhydr/))
+[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/wcurrier) 
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/wcurrier)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/william-currier-93877b83?trk=nav_responsive_tab_profile_pic)
 
 - [Zach Lifton](http://www.tectonics.eas.gatech.edu/zlifton/) ([Geosyntec Consultants](http://geosyntec.com/)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/zlifton)
