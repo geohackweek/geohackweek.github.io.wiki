@@ -98,6 +98,10 @@
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lpiep) 
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/logan-piepmeier-09545b25)
 
+- [Maninder Pal Singh Thind] (https://depts.washington.edu/airqual/people.php)
+[![twitter icon](https://geohackweek.github.io/img/twitter-black.png)](https://twitter.com/thind222)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/maninder-pal-singh-thind-6158781a)
+
 - [Matthew Bechle](https://depts.washington.edu/airqual/people.php) ([University of Washington Dept of Civil & Environmental Engineering](http://www.ce.washington.edu/index.php)) 
 [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/matthewbechle)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/matthewbechle)
