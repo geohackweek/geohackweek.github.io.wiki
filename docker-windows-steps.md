@@ -2,7 +2,7 @@
   ```sh
    docker_machine ip default
 ``` 
-let's call the returned values the __<ip_address>__
+let's call the returned values the <ip_address>
 
 2 - On your command line:
 ```sh
