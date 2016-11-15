@@ -2,7 +2,7 @@
   ```sh
    docker_machine ip default
 ``` 
-let's call the returned values the _<ip address>_
+let's call the returned values the _ip address_
 
 2 - On your command line:
 ```sh
@@ -16,5 +16,5 @@ jupyter notebook --notebook dir=/notebooks --ip="*" --port 8888 --no-browser
 
 4- in your browser, type:
 ```sh
-_<ip address>_:8888
+_ip address_:8888
 ``` 
