@@ -1,7 +1,7 @@
 ## WINDOWS
 1- In the docker prompt:
-  ```sh
-   docker_machine ip default
+```sh
+docker_machine ip default
 ``` 
 let's call the returned values the "IPaddress"
 
