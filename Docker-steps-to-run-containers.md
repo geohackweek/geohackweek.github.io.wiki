@@ -7,7 +7,7 @@ let's call the returned values the "IPaddress"
 
 2 - On your command line:
 ```sh
-docker run -itp 8888:8888 --name jupyter_container geohack2016/arraystutorial
+docker run -itp 8888:8888 --name jupyter_container geohackweek2016/arraystutorial
 ```
 
 3 - on your command line:
@@ -25,7 +25,7 @@ IPaddress:8888
 ## MAC OSX/Linux
 1 - On your command line:
 ```sh
-docker run -i -t -p 8888:8888 --name jupyter_container geohack2016/arraystutorial
+docker run -i -t -p 8888:8888 --name jupyter_container geohackweek2016/arraystutorial
 ```
 
 2 - on your command line:
