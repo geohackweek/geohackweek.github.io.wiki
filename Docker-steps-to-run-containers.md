@@ -7,12 +7,12 @@ let's call the returned values the "IPaddress"
 
 2 - On your command line:
 ```sh
-docker run -itp 8888:8888 --name jupyter_container geohack2016/vectortutorial
+docker run -itp 8888:8888 --name jupyter_container geohack2016/arraystutorial
 ```
 
 3 - on your command line:
 ```sh
-jupyter notebook --notebook-dir=/notebooks --ip="*" --port 8888 --no-browser
+jupyter notebook --notebook-dir=/notebooks --ip="*" --port=8888 --no-browser
 ```
 
 4- in your browser, type:
@@ -30,7 +30,7 @@ docker run -i -t -p 8888:8888 --name jupyter_container geohack2016/arraystutoria
 
 2 - on your command line:
 ```sh
-jupyter notebook --notebook-dir=/notebooks --ip="*" --port = 8888 --no-browser
+jupyter notebook --notebook-dir=/notebooks --ip="*" --port=8888 --no-browser
 ```
 
 3 - in your browser, type:
